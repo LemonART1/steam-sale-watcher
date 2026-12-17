@@ -1,0 +1,29 @@
+/* Sale Watcher screen layout on top of ui.css */
+.watch-item{display:flex;align-items:center;gap:9px;width:100%;padding:4px 8px;border:0;border-radius:var(--r-sm);background:none;color:var(--muted);font:inherit;text-align:left;cursor:pointer;line-height:1.35}
+.watch-item:hover{background:var(--panel);color:var(--text)}
+.watch-item.on{background:var(--accent-soft);color:var(--text)}
+.watch-item img{width:52px;height:30px;object-fit:cover;background:var(--panel-2);border:1px solid var(--border);border-radius:6px;flex:none}
+.side-actions{display:flex;gap:6px;padding:0 4px}
+.side-actions .btn{flex:1;min-width:0;padding:8px 4px;font-size:12px;overflow:hidden;text-overflow:ellipsis}
+.watch-sub{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.watch-meta{min-width:0;flex:1}
+.watch-name{display:block;color:var(--text);font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.watch-price{display:block;font-size:11px;color:var(--dim)}
+.side .side-list{flex:none}
+.side .lang{margin-top:auto}
+.side-form{padding:2px 4px}
+.deal-card{display:grid;grid-template-columns:400px minmax(0,1fr);gap:18px}
+@media (max-width:1000px){.deal-card{grid-template-columns:minmax(0,1fr)}}
+.deal-cover{width:100%;border-radius:var(--r-sm);border:1px solid var(--border);display:block}
+.deal-title{font-size:24px;font-weight:700;line-height:1.2;margin:2px 0 6px}
+.price-now{font-size:26px;font-weight:700}
+.price-was{color:var(--muted);text-decoration:line-through;margin-left:8px}
+.discount-badge{background:var(--accent-soft);color:var(--accent);margin-left:8px}
+.warn-line{color:var(--error);font-size:13px;margin-top:8px}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tab-btn{padding:7px 16px;border:1px solid var(--border);border-radius:99px;background:var(--panel-2);color:var(--muted);font:inherit;font-weight:600;cursor:pointer}
+.tab-btn.on{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.settings-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 14px}
+.progress-wrap{margin-bottom:12px}
+.progress-wrap span{color:var(--muted);font-size:13px}
+.chart-box{background:var(--side);border:1px solid var(--border);border-radius:var(--r-sm);padding:10px}
